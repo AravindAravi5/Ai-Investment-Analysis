@@ -114,16 +114,3 @@ To run unit and integration tests:
 npm test
 ```
 
----
-
-## 📦 Deployment to Vercel
-
-1. Push your updated code to your GitHub Repository:
-   ```bash
-   git add .
-   git commit -m "feat: complete investment research agent with langgraph"
-   git push -u origin master
-   ```
-2. Import the repo into your Vercel Dashboard.
-3. Configure the environment variables in Vercel's project settings.
-4. Deploy!
